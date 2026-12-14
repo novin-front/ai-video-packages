@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ساخت ویدیو با هوش مصنوعی | پکیج‌ها و قیمت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0D0E1C;--card:#16182C;--line:#2A2D4A;--txt:#F4F4FB;--mut:#A9ADCF;--acc:#FF5C7A;--acc2:#8B7CFF}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+h1,h2,h3{margin:0;line-height:1.35}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);background:rgba(255,92,122,.12);padding:6px 14px;border-radius:999px}
+/* hero */
+.hero{position:relative;padding:72px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-200px -200px auto auto;width:640px;height:640px;background:radial-gradient(circle,rgba(139,124,255,.28),transparent 65%);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:52px;font-weight:900;margin-top:18px}
+.hero h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--mut);margin:18px 0 0;max-width:520px}
+.stats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-size:28px;font-weight:900}
+.stats span{font-size:13px;color:var(--mut)}
+.coll{position:relative;height:520px}
+.coll .f{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08)}
+.coll .a{width:62%;aspect-ratio:16/9;top:0;left:0;transform:rotate(-3deg)}
+.coll .b{width:34%;aspect-ratio:9/16;top:40px;right:0;transform:rotate(4deg)}
+.coll .c{width:30%;aspect-ratio:9/16;bottom:0;left:12%;transform:rotate(2deg)}
+.coll .d{width:46%;aspect-ratio:16/9;bottom:30px;right:18%;transform:rotate(-2deg)}
+/* portfolio */
+section{padding:72px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.sh h2{font-size:34px;font-weight:900;margin-top:10px}
+.sh p{color:var(--mut);margin:6px 0 0;max-width:520px}
+.work{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.wk{position:relative;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.wk .cap{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(0deg,rgba(8,9,20,.92),transparent)}
+.wk .cap b{display:block;font-size:17px}
+.wk .cap span{font-size:13px;color:var(--mut)}
+.wk img{transition:transform .5s}.wk:hover img{transform:scale(1.05)}
+.s1{grid-column:span 7;aspect-ratio:16/9}.s2{grid-column:span 5;aspect-ratio:16/9}
+.v{grid-column:span 3;aspect-ratio:9/16}
+@media(max-width:980px){.pk[style]{grid-template-columns:1fr!important}}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.p{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.p .th{height:150px;position:relative}
+.p .th::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--card),transparent 70%)}
+.p .bd{padding:4px 22px 24px;display:flex;flex-direction:column;flex:1}
+.p h3{font-size:22px;font-weight:900}
+.p .for{font-size:13px;color:var(--mut);margin-top:2px}
+.p .pr{margin:16px 0 4px;font-size:34px;font-weight:900;letter-spacing:-.5px}
+.p .pr small{font-size:15px;font-weight:500;color:var(--mut);margin-right:4px}
+.p .len{font-size:13px;color:var(--acc2);font-weight:700}
+.p ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:9px;font-size:14px}
+.p li{display:flex;gap:9px;align-items:flex-start}
+.p li svg{flex:none;margin-top:6px}
+.p li.no{color:#6B6F92}
+.p.hot{border:2px solid var(--acc);transform:translateY(-10px);box-shadow:0 30px 70px rgba(255,92,122,.18)}
+.badge{position:absolute;top:14px;left:14px;z-index:2;background:var(--acc);color:#fff;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px}
+.save{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;color:#5BE3A6;background:rgba(91,227,166,.12);padding:3px 10px;border-radius:999px}
+/* extras + terms */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.box h3{font-size:20px;font-weight:900;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row:last-child{border-bottom:0}
+.row b{white-space:nowrap}
+.step{display:flex;gap:14px;padding:10px 0;font-size:15px}
+.step i{flex:none;width:30px;height:30px;border-radius:50%;background:rgba(139,124,255,.18);color:var(--acc2);font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.cta{margin:0 auto 80px;background:linear-gradient(120deg,#FF5C7A,#8B7CFF);border-radius:28px;padding:44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta h2{font-size:30px;font-weight:900}
+.cta p{margin:6px 0 0;opacity:.9}
+.btn{display:inline-block;background:#fff;color:#16182C;font-weight:800;padding:14px 30px;border-radius:14px;text-decoration:none}
+.sec{font-size:13px;color:var(--mut);text-align:center;padding-bottom:40px}
+@media(max-width:980px){.hgrid,.two{grid-template-columns:1fr}.pk{grid-template-columns:1fr 1fr}.coll{height:420px}.p.hot{transform:none}.s1,.s2{grid-column:span 12}.v{grid-column:span 6}}
+@media(max-width:600px){.pk{grid-template-columns:1fr}.hero h1{font-size:36px}.coll{height:330px}}
+.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.clip{margin:0;overflow:hidden;border-radius:20px;background:var(--card);border:1px solid var(--line);grid-column:span 2;--ratio:9/16}
+.clip.wide{grid-column:span 3;--ratio:16/9}
+.clip .preview,.clip video{display:block;position:relative;width:100%;aspect-ratio:var(--ratio);background:#090a12}
+.preview span{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#131429c9;border:1px solid #fff9;color:white;font:22px sans-serif}
+.preview:focus-visible{outline:3px solid var(--acc2);outline-offset:-4px}
+.clip figcaption{padding:14px 18px}.clip small{display:block;color:var(--mut)}
+@media(prefers-reduced-motion:no-preference){.preview span{transition:background .18s,scale .18s}.preview:hover span,.preview:focus-visible span{background:#a93455;scale:1.04}}
+@media(max-width:600px){.gallery{grid-template-columns:1fr}.clip,.clip.wide{grid-column:auto}.vertical .preview,.vertical video{max-height:65vh}.vertical img{object-fit:contain}}
+@keyframes rise { from { opacity:0; translate:0 22px } }
+@keyframes assemble { from { opacity:0; translate:0 30px; rotate:-7deg; scale:.91 } }
+@keyframes shutter { from { clip-path:inset(43% 0 round 18px); opacity:.25 } to { clip-path:inset(0 round 18px) } }
+@keyframes deal { from { opacity:0; translate:0 34px; rotate:3deg } }
+@keyframes unfold { from { opacity:0; transform:perspective(900px) rotateX(-15deg); transform-origin:top } }
+@keyframes slide-in { from { opacity:0; translate:var(--offset,32px) 0 } }
+@keyframes spotlight { from { opacity:.2; scale:.95 } }
+@keyframes glint { from { transform:translateX(-150%) skewX(-18deg) } to { transform:translateX(450%) skewX(-18deg) } }
+@media (prefers-reduced-motion:no-preference) {
+  .hero .hgrid > :first-child { animation:rise .65s ease-out backwards }
+  .hero .f { animation:assemble .75s cubic-bezier(.2,.8,.2,1) var(--delay,0ms) backwards }
+  .entered { animation:var(--effect,rise) .68s cubic-bezier(.2,.75,.22,1) var(--delay,0ms) backwards }
+  .clip { --effect:shutter }
+  .plans .p { --effect:deal }
+  .economy .p { --effect:unfold }
+  .two .box { --effect:slide-in }
+  .two .box + .box { --offset:-32px }
+  .cta { --effect:spotlight; position:relative; overflow:hidden }
+  .cta.entered::after { content:""; position:absolute; inset:-30% auto -30% 0; width:30%; background:linear-gradient(90deg,transparent,#ffffff32,transparent); pointer-events:none; animation:glint .95s ease-in-out both }
+  :is(.f,.clip,.p):nth-child(2n) { --delay:70ms }
+  :is(.f,.clip,.p):nth-child(3n) { --delay:120ms }
+  .hero .f:last-child { --delay:175ms }
+}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="w hgrid">
+  <div>
+    <span class="tag">ویدیو با هوش مصنوعی</span>
+    <h1>داستان برند شما،<br><span>با کاراکتر و صدای خودش</span></h1>
+    <p>از سناریو و طراحی کاراکتر تا صداگذاری، موزیک و خواننده هوش مصنوعی. ویدیوی کوتاه برای اینستاگرام، تبلیغ و کمپین، بدون فیلمبرداری.</p>
+    <div class="stats">
+      <div><b>۳۰ تا ۶۰ ثانیه</b><span>هر ویدیو</span></div>
+      <div><b>کاراکتر ثابت</b><span>در همه قسمت‌ها</span></div>
+      <div><b>۱۶:۹ و ۹:۱۶</b><span>یوتیوب و ریلز</span></div>
+    </div>
+  </div>
+  <div class="coll" aria-hidden="true">
+    <div class="f a"><img src="assets/deb1227a8cc6.jpg" alt=""></div>
+    <div class="f b"><img src="assets/af3292f3be30.jpg" alt=""></div>
+    <div class="f d"><img src="assets/5b5c11c72eea.jpg" alt=""></div>
+    <div class="f c"><img src="assets/ebec9bf48441.jpg" alt=""></div>
+  </div>
+</div></header>
+
+<section><div class="w">
+  <div class="sh"><div><span class="tag">نمونه کارها</span><h2>چیزهایی که ساخته‌ایم</h2></div>
+    <p>یک سریال کمدی با کاراکترهای ثابت، ویدیوی معرفی اپ موبایل بانک، موزیک ویدیوی یلدایی با مسکات و خواننده هوش مصنوعی.</p></div>
+<div class="gallery"><figure class="clip wide">
+  <a class="preview" href="CatchUp_Holidays_Ep1_TheGiftCard_v5.mp4" aria-label="پخش کارت هدیه"><img loading="lazy" decoding="async" src="assets/CatchUp_Holidays_Ep1_TheGiftCard_v5.jpg" alt=""><span aria-hidden="true">▶</span></a>
+  <figcaption><strong>کارت هدیه</strong><small>قسمت اول سریال کمدی CatchUp</small></figcaption>
+</figure>
+<figure class="clip wide">
+  <a class="preview" href="Ep3_NewYearNewManager_v6.mp4" aria-label="پخش سال نو، مدیر جدید"><img loading="lazy" decoding="async" src="assets/Ep3_NewYearNewManager_v6.jpg" alt=""><span aria-hidden="true">▶</span></a>
+  <figcaption><strong>سال نو، مدیر جدید</strong><small>قسمت سوم سریال کمدی CatchUp</small></figcaption>
+</figure>
+<figure class="clip vertical">
+  <a class="preview" href="Khavarmianeh_MobileBank_Yalda_v1.mp4" aria-label="پخش یلدا با موبایل‌بانک خاورمیانه"><img loading="lazy" decoding="async" src="assets/Khavarmianeh_MobileBank_Yalda_v1.jpg" alt=""><span aria-hidden="true">▶</span></a>
+  <figcaption><strong>یلدا با موبایل‌بانک خاورمیانه</strong><small>معرفی اپلیکیشن</small></figcaption>
+</figure>
+<figure class="clip vertical">
+  <a class="preview" href="Espadana_Yalda_Doneh_v4.mp4" aria-label="پخش یلدای اسپادانا با دونه"><img loading="lazy" decoding="async" src="assets/Espadana_Yalda_Doneh_v4.jpg" alt=""><span aria-hidden="true">▶</span></a>
+  <figcaption><strong>یلدای اسپادانا با دونه</strong><small>موزیک‌ویدیوی مناسبتی</small></figcaption>
+</figure>
+<figure class="clip vertical">
+  <a class="preview" href="CatchUpAI_PrecisionPraise_Halloween_9x16.mp4" aria-label="پخش هالووین با CatchUp"><img loading="lazy" decoding="async" src="assets/CatchUpAI_PrecisionPraise_Halloween_9x16.jpg" alt=""><span aria-hidden="true">▶</span></a>
+  <figcaption><strong>هالووین با CatchUp</strong><small>انیمیشن دو‌بعدی</small></figcaption>
+</figure></div></div></section>
+<section style="padding-top:20px"><div class="w">
+  <div class="sh"><div><span class="tag">پکیج‌ها</span><h2>یک پکیج انتخاب کنید</h2></div>
+    <p>قیمت‌ها به تومان است و هزینه ابزارهای هوش مصنوعی در آن حساب شده.</p></div>
+  <div class="pk plans">
+
+    <div class="p"><div class="th"><img src="assets/206ebb791d2e.jpg" alt="" style="object-position:50% 30%"></div><div class="bd">
+      <h3>پایه</h3><div class="for">پست یا تبلیغ ساده</div>
+      <div class="pr">۱۲<small>میلیون</small></div><div class="len">۳۰ ثانیه</div>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>سناریو و متن</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>صدای آماده</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>موزیک، زیرنویس، کارت پایانی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۱ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>خروجی در یک سایز</li><li class="no"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B6F92" stroke-width="3" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>کاراکتر اختصاصی</li>
+      </ul></div></div>
+
+    <div class="p hot"><span class="badge">پرطرفدار</span><div class="th"><img src="assets/aec9dfedfae4.jpg" alt="" style="object-position:70% 30%"></div><div class="bd">
+      <h3>داستانی</h3><div class="for">معرفی محصول با کاراکتر</div>
+      <div class="pr">۲۴<small>میلیون</small></div><div class="len">۴۵ تا ۶۰ ثانیه</div>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۱ کاراکتر اختصاصی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>سناریو و دیالوگ</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>صدای اختصاصی برای هر کاراکتر</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>موزیک، زیرنویس، کارت پایانی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۲ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>دو سایز ۱۶:۹ و ۹:۱۶</li>
+      </ul></div></div>
+
+    <div class="p"><div class="th"><img src="assets/ebec9bf48441.jpg" alt="" style="object-position:50% 42%"></div><div class="bd">
+      <h3>موزیکال</h3><div class="for">یلدا، نوروز، تولد برند</div>
+      <div class="pr">۲۰<small>میلیون</small></div><div class="len">۳۰ ثانیه آواز</div>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>کاراکتر خواننده یا مسکات</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>شعر و آهنگ اختصاصی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>خواننده هوش مصنوعی با لب‌خوانی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>کارت پایانی برند</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۲ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>ریلز ۹:۱۶ و کاور</li>
+      </ul></div></div>
+
+    <div class="p"><div class="th"><img src="assets/57f3d85de884.jpg" alt="" style="object-position:60% 40%"></div><div class="bd">
+      <h3>کمپین</h3><div class="for">سریال یا کمپین چندقسمتی</div>
+      <div class="pr">۸۵<small>میلیون</small></div><div class="len">۴ قسمت ۴۵ تا ۶۰ ثانیه‌ای</div>
+      <span class="save">۱۰ میلیون صرفه‌جویی</span>
+      <ul>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>تا ۳ کاراکتر ثابت</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>سناریو برای هر ۴ قسمت</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>صدای اختصاصی کاراکترها</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۲ دور اصلاح برای هر قسمت</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>دو سایز و کاور برای هر قسمت</li>
+      </ul></div></div>
+
+  </div>
+</div></section>
+
+
+<section style="padding-top:10px"><div class="w">
+  <div class="sh"><div><span class="tag" style="color:var(--acc2);background:rgba(139,124,255,.14)">پکیج‌های اقتصادی</span><h2>دو بعدی و تبلیغ نرم‌افزار</h2></div>
+    <p>هزینه ساخت ویدیو با هوش مصنوعی ندارد، برای همین قیمت پایین‌تری دارد.</p></div>
+  <div class="pk economy" style="grid-template-columns:repeat(3,1fr)">
+    <div class="p"><div class="th"><img src="assets/0aee23747b03.jpg" alt="" style="object-position:50% 40%"></div><div class="bd">
+      <h3>دو بعدی کوتاه</h3><div class="for">پست، استوری و مناسبت‌ها</div>
+      <div class="pr">۸<small>میلیون</small></div><div class="len">۲۰ تا ۳۰ ثانیه</div>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>کاراکتر ساده دو بعدی</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>ایده و متن</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>موزیک و افکت</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۱ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>خروجی ۹:۱۶ یا ۱۶:۹</li></ul></div></div>
+    <div class="p hot"><span class="badge" style="background:var(--acc2)">پیشنهاد ما</span><div class="th"><img src="assets/3b39afbbbbd7.jpg" alt="" style="object-position:50% 45%"></div><div class="bd">
+      <h3>دو بعدی داستانی</h3><div class="for">معرفی اپ یا خدمت با داستان</div>
+      <div class="pr">۱۴<small>میلیون</small></div><div class="len">تا ۶۰ ثانیه</div>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>طراحی ۲ تا ۳ کاراکتر</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>سناریو و دیالوگ</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>زیرنویس و صداگذاری</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>نمایش صفحه‌های اپ</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۲ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>دو سایز</li></ul></div></div>
+    <div class="p"><div class="th"><img src="assets/f06d8790d048.jpg" alt="" style="object-position:50% 40%"></div><div class="bd">
+      <h3>تبلیغ نرم‌افزار</h3><div class="for">SaaS، اپ موبایل، پنل سازمانی</div>
+      <div class="pr">۱۲<small>میلیون</small></div><div class="len">۳۰ تا ۶۰ ثانیه</div>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>انیمیشن صفحه‌های واقعی محصول</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>سناریو مشکل و راه حل</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>زیرنویس یا نریشن</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>موزیک و افکت</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>۲ دور اصلاح</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5BE3A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>دو سایز</li></ul></div></div>
+  </div>
+</div></section>
+<section style="padding-top:10px"><div class="w two">
+  <div class="box"><h3>خدمات اضافه</h3>
+    <div class="row"><span>نسخه دوم در سایز دیگر</span><b>۲ میلیون</b></div>
+    <div class="row"><span>کاور در دو سایز</span><b>۱ میلیون</b></div>
+    <div class="row"><span>هر دور اصلاح اضافه</span><b>۲ میلیون</b></div>
+    <div class="row"><span>هر کاراکتر اضافه</span><b>۳ میلیون</b></div>
+    <div class="row"><span>تحویل فوری، زیر ۳ روز</span><b>۳۰٪ اضافه</b></div>
+  </div>
+  <div class="box"><h3>روند کار</h3>
+    <div class="step"><i>۱</i><span>جلسه آشنایی و تأیید سناریو</span></div>
+    <div class="step"><i>۲</i><span>طراحی و تأیید کاراکتر</span></div>
+    <div class="step"><i>۳</i><span>ساخت ویدیو، صدا و موزیک</span></div>
+    <div class="step"><i>۴</i><span>اصلاح و تحویل نهایی</span></div>
+    <p style="margin:14px 0 0;font-size:13px;color:var(--mut)">۵۰٪ پیش‌پرداخت. تغییر بعد از تأیید سناریو یا کاراکتر، دور اصلاح حساب می‌شود. قیمت‌ها تا دو هفته معتبر است.</p>
+  </div>
+</div></section>
+
+<div class="w"><div class="cta">
+  <div><h2>ویدیوی برند شما، این بار با هوش مصنوعی</h2><p>برای مشاوره رایگان و پیش‌فاکتور پیام بدهید.</p></div>
+  <a class="btn" href="tel:+989120389722" style="direction:ltr">۰۹۱۲ ۰۳۸ ۹۷۲۲</a>
+</div></div>
+<div class="sec">عسل اسمعیلی، طراح و مدیر محصول · <a href="tel:+989120389722" style="color:inherit">۰۹۱۲۰۳۸۹۷۲۲</a></div>
+<script>
+if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  const entrances = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('entered');
+        entrances.unobserve(entry.target);
+      }
+    }
+  }, { rootMargin: '0px 0px -24px 0px' });
+  document.querySelectorAll('.sh, .clip, .p, .box, .cta, .sec').forEach(item => entrances.observe(item));
+}
+
+document.querySelectorAll('.preview').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const player = document.createElement('video');
+    player.controls = true;
+    player.playsInline = true;
+    player.poster = link.querySelector('img').src;
+    player.src = link.href;
+    player.setAttribute('aria-label', link.getAttribute('aria-label'));
+    player.addEventListener('play', () => {
+      document.querySelectorAll('video').forEach(other => { if (other !== player) other.pause(); });
+    });
+    link.replaceWith(player);
+    player.focus();
+    player.play().catch(() => {});
+  });
+});
+</script>
+</body>
+</html>
